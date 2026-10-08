@@ -5,6 +5,6 @@
 ## Colegio
 * Unidad Educativa "8 de Noviembre"
 ## Especialidad
-* Computacion
+* Computación 
 ## Edad
 * 18 años
